@@ -1,0 +1,6 @@
+docs/
+images/
+test_codes/
+venv
+.env
+yolo11m.pt
